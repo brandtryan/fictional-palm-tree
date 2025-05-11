@@ -24,7 +24,7 @@
     "google-auth-library": "^9.6.3",
     "got": "^13.0.0",
     "http-errors": "^2.0.0",
-    "http-proxy-middleware": "^2.0.6",
+    "http-proxy-middleware": "^2.0.9",
     "nanoid": "^5.0.5",
     "openai": "^4.28.0",
     "pino": "^8.18.0",
