@@ -4195,7 +4195,7 @@ __metadata:
     "@hono/zod-validator": "npm:^0.1.11"
     "@types/node": "npm:^20.11.18"
     happy-dom: "npm:^13.3.8"
-    hono: "npm:^4.0.2"
+    hono: "npm:^4.10.2"
     jose: "npm:^5.2.2"
     toml: "npm:^3.0.0"
     typescript: "npm:~5.3.3"
@@ -6111,10 +6111,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"hono@npm:^4.0.2":
-  version: 4.0.2
-  resolution: "hono@npm:4.0.2"
-  checksum: 10/e354fe65755aed1b7aa8f62190383a4f85c2bb2c7cec70554f1b5c0d0936088ddd483052065d2f5d9f4e6d70059732890bdc12d234cfc98d6b74e515bf93c7b0
+"hono@npm:^4.10.2":
+  version: 4.10.2
+  resolution: "hono@npm:4.10.2"
+  checksum: 10/92223307d2340fdb25c657363908b4ee679e28a2b9fae3767201a5b923d8a71f5588ec8f9d041ebd4876f8eb06c0a8f5044990ce290b8e5bc37b25a371de393d
   languageName: node
   linkType: hard
 
