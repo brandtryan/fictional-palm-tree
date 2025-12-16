@@ -2312,10 +2312,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@trpc/server@npm:^10.45.1":
-  version: 10.45.1
-  resolution: "@trpc/server@npm:10.45.1"
-  checksum: 10/f502705c65e9b2a47cfecad72e091dcd27873af0ba61d0de1f0c335ef398da142e8647ae220100c568450c0a306c07258842797db9fc819ca66174ea4ddf8cbb
+"@trpc/server@npm:^10.45.3":
+  version: 10.45.3
+  resolution: "@trpc/server@npm:10.45.3"
+  checksum: 10/5d968d7938de4e23e779d0c8d1bcb0c8ac14d51dcd55f612631b06474428f0973638c6bb881ec23315207efc1d9b55fe596dd5ca0ade52af724d92935492a71a
   languageName: node
   linkType: hard
 
@@ -9025,7 +9025,7 @@ __metadata:
   dependencies:
     "@google-cloud/firestore": "npm:^7.3.0"
     "@googleapis/identitytoolkit": "npm:^8.0.1"
-    "@trpc/server": "npm:^10.45.1"
+    "@trpc/server": "npm:^10.45.3"
     "@types/express": "npm:^4.17.21"
     "@types/http-errors": "npm:^2.0.4"
     "@types/node": "npm:^20.11.18"
